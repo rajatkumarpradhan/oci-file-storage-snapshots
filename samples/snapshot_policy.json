@@ -1,0 +1,9 @@
+{
+  "_comment": "SIMULATED snapshot policy document, hand-written to demo the auditor. Not an export from OCI.",
+  "timezone": "UTC",
+  "policy_active": true,
+  "schedules": [
+    {"name": "daily", "period": "DAILY", "hour_of_day": 2, "retention_duration_in_seconds": 604800},
+    {"name": "weekly", "period": "WEEKLY", "day_of_week": "SUNDAY", "hour_of_day": 3, "retention_duration_in_seconds": 1209600}
+  ]
+}
